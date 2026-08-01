@@ -4,7 +4,8 @@ import  Hero  from "./components/Hero.jsx"
 
 function App() {
   return (
-    <div className="w-full min-h-screen  ">
+    <div className="w-full min-h-screen "
+    >
       <Hero/>
     </div>
   );
