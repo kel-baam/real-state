@@ -2,15 +2,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400..700;1,400..700&family=Jim+Nightshade&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400..700;1,400..700&family=Jim+Nightshade&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Jim+Nightshade&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/inter";
-
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --font-title: "Gelasio", serif;
+  --font-title: "Fraunces", serif;
   --font-body: "Inter", sans-serif;
 
 }
@@ -35,7 +35,7 @@
     /* --font-title: "Playfair Display", serif; */
 
     --font-body: "Inter", sans-serif;
-  --font-title: "Gelasio", serif;
+  --font-title: "Fraunces", serif;
 
   letter-spacing: 0.18px;
   color-scheme: light dark;

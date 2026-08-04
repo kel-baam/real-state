@@ -16,7 +16,7 @@ export default function Contact() {
   };
 
   return (
-    <section className="relative z-10 px-4 md:px-12 py-24 ">
+    <section id="Contact" className="relative z-10 px-4 md:px-12 py-24 ">
       {/* Header */}
       <motion.div
         initial={{ y: 30, opacity: 0 }}

@@ -7,17 +7,17 @@ import {
 } from "@/components/ui/sheet";
 
 export default function NavBar() {
-  const navLinks = ["Home", "Listings", "About", "Contact"];
+  const navLinks = ["Home","About", "Listings",  "Contact"];
 
   return (
     <motion.header
       initial={{ y: "-100%", opacity: 0 }}
       whileInView={{ y: "0%", opacity: 1 }}
       viewport={{ once: false, amount: 0 }}
-      transition={{ delay: 0.4, duration: 1, ease: "easeOut" }}
+      transition={{ delay: 0.2, duration: 1, ease: "easeOut" }}
       className="relative z-10 flex items-center justify-between px-4 md:px-12 py-8 "
     >
-      <span className="font-[Inter] text-2xl lg:text-xl md:text-sm font-bold text-stone-100 uppercase tracking-wide">
+      <span className="font-title italic  font-bold text-2xl lg:text-xl md:text-sm  text-stone-100 uppercase tracking-wide">
         BM <span className="text-amber-400/90">ESTATE</span>
       </span>
 
@@ -26,7 +26,7 @@ export default function NavBar() {
         {navLinks.map((item) => (
           
           <a  key={item}
-            href="#"
+            href={`#${item}`}
             className="font-[Inter] lg:text-xl md:text-sm tracking-[0.12em] uppercase text-stone-100/80 hover:text-amber-400/90 transition-colors"
           >
             {item}
@@ -54,7 +54,7 @@ export default function NavBar() {
               {navLinks.map((item) => (
                 
                  <a key={item}
-                  href="#"
+                  href={`#${item}`}
                   className="font-[Inter] text-2xl tracking-[0.1em] uppercase text-stone-100/90 hover:text-amber-400/90 transition-colors"
                 >
                   {item}

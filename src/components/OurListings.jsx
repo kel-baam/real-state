@@ -10,8 +10,11 @@ const rooms = [
     image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1400&auto=format&fit=crop" },
   { id: "bedroom", label: "The Primary Suite", sub: "Quiet, calm, iconic",
     image: "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?q=80&w=1400&auto=format&fit=crop" },
-  { id: "bathroom", label: "The Bath", sub: "Marble, light, stillness",
-    image: "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?q=80&w=1400&auto=format&fit=crop" },
+  {
+  id: "bathroom",label: "The Bath",sub: "Marble, light, stillness",
+  image:
+    "https://images.unsplash.com/photo-1759223607861-f0ef3e617739?q=80&w=1400&auto=format&fit=crop",
+},
 ];
 
 export default function RoomCarousel() {
@@ -28,13 +31,13 @@ export default function RoomCarousel() {
 
   const slotStyles = {
     prev: { width: "18vw", height: "55vh", opacity: 0.5, x: 0 },
-    center: { width: "45vw", height: "90vh", opacity: 1, x: 0 },
+    center: { width: "35vw", height: "70vh", opacity: 1, x: 0 },
     next: { width: "18vw", height: "55vh", opacity: 0.5, x: 0 },
   };
 
   return (
-    <section className="relative z-10 px-4 md:px-12 py-20 border-4 border-t-0 overflow-hidden">
-      <div className="mb-10">
+    <section id="Listings" className="relative z-10 px-4 md:px-12 py-5  overflow-hidden">
+      <div className="mb-6">
         <span className="font-[Inter] text-amber-400/90 text-sm tracking-[0.2em] uppercase">
           Inside The Home
         </span>
@@ -57,7 +60,7 @@ export default function RoomCarousel() {
                     ? getIndex(1)
                     : activeIndex
                 )
-              }
+              }Listings
               initial={{
                 opacity: 0,
                 x: room.role === "next" ? 200 : room.role === "prev" ? -200 : 0,

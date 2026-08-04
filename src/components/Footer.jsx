@@ -45,7 +45,7 @@ export default function Footer() {
             {navLinks.map((item) => (
               
                <a key={item}
-                href="#"
+                href={`#${item}`}
                 className="font-[Inter] text-stone-100/80 hover:text-amber-400/90 transition-colors text-sm tracking-wide uppercase w-fit"
               >
                 {item}
