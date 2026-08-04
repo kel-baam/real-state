@@ -7,6 +7,16 @@ A private-collection real estate landing page built around motion, restraint, an
 ![Motion](https://img.shields.io/badge/Motion-Framer_Motion-black)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
+
+## Preview
+ 
+| Hero | About |
+|---|---|
+| ![Hero section](./src/assets/images/first.png)) | ![About section](./src/assets/images/second.png) |
+ 
+| Room Showcase | Contact |
+|---|---|
+| ![Room showcase carousel](./src/assets/images/third.png) | ![Contact section](./src/assets/images/fourth.png) |
 ## Overview
 
 BM Estate is a concept real estate website that leans on deliberate motion and typography instead of dense content or heavy UI. The goal was a site that feels like a private collection — chosen for how homes *feel* to live in, not just how they photograph.
